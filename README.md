@@ -727,9 +727,8 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## Contact & Social
 
-- **GitHub**: https://github.com/Piyush-Rwt/TimetableApp/
-- **Email**: piyushrawat989@gmail.com
-- **LinkedIn**: https://www.linkedin.com/in/piyush-rawat-/
+- **GitHub**: https://github.com/sumitrana1020/TimetableApp/
+- **Email**: sumitsinghr26@gmail.com
 
 ---
 
