@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.vscode/
+dist/
+build/
+*.spec
+.DS_Store
+Thumbs.db
+*.zip
+releases/
+*.db
+!saved_tt/exams.db
+!saved_tt/timetable_forge.db
+!saved_tt/timetables.db
